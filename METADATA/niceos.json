@@ -1,0 +1,121 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:docbook:xslt10-stylesheets:*:*:*:*:*:*:*:*",
+      "reason": "github docbook/xslt10-stylesheets"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:docbook-xsl:docbook-xsl:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "zip"
+    ],
+    "Provides": [
+      "docbook-style-xsl"
+    ],
+    "Requires": [
+      "libxml2"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/docbook-xsl@1.79.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1e30b42e2e38dae4f331e88343c64142ff1bd621ba4f306252998000cea56ab9",
+  "metadata_format": 2,
+  "package_dir": "docbook-xsl",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/docbook-xsl.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "docbook-xsl-nons-1.79.2.tar.bz2",
+        "gost12": "f2bcd3266130b2cf95fbaac88bc6aaba84f6ac714f4766233dc91de3d585253a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "docbook-xsl-nons-1.79.2.tar.bz2",
+        "remote_url": "https://github.com/docbook/xslt10-stylesheets/releases/download/release/1.79.2/docbook-xsl-nons-1.79.2.tar.bz2",
+        "sha256": "ee8b9eca0b7a8f89075832a2da7534bce8c5478fc8fc2676f512d5d87d832102",
+        "size": 23400667,
+        "token": "https://github.com/docbook/xslt10-stylesheets/releases/download/release/1.79.2/docbook-xsl-nons-1.79.2.tar.bz2",
+        "wanted": "docbook-xsl-nons-1.79.2.tar.bz2"
+      },
+      {
+        "dst_name": "docbook-xsl-nons-1.79.2-stack_fix-1.patch",
+        "gost12": "80dc5ad43885c20738ecfc4a54d7fb2ab4b27207e92989985a350427f7b43c60",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "docbook-xsl-nons-1.79.2-stack_fix-1.patch",
+        "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/docbook-xsl-nons-1.79.2-stack_fix-1.patch",
+        "sha256": "a92c39715c54949ba9369add1809527b8f155b7e2a2b2e30cb4b39ee715f2e30",
+        "size": 1744,
+        "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/docbook-xsl-nons-1.79.2-stack_fix-1.patch",
+        "wanted": "docbook-xsl-nons-1.79.2-stack_fix-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.79.2-1",
+    "gost12": "954bad49ca31cf6e3b2c88fca846d11f583a4e7e986e27f431ed954334e7a12e",
+    "license": "MIT",
+    "name_tag": "docbook-xsl",
+    "preprocessed_sha256": "f0437ff2b127a0b7c72029e603fa19f5200b2d0b152a90619505755ebe01d649",
+    "release": "1",
+    "sha256": "05ef7331fb5665130c4537a576c2d0fba333d0b94c56cc7bd01841db170b257d",
+    "summary": "XSL stylesheets for transforming DocBook XML documents into various formats",
+    "url": "https://www.docbook.org",
+    "version": "1.79.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "docbook/xslt10-stylesheets"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.docbook.org",
+      "www.linuxfromscratch.org"
+    ]
+  }
+}

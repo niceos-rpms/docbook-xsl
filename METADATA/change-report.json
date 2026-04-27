@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "docbook-xsl",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.79.2-1",
+        "old": "1.79.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "docbook-xsl",
+        "old": "docbook-xsl"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.79.2",
+        "old": "1.79.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "docbook-xsl-nons-1.79.2-stack_fix-1.patch",
+        "docbook-xsl-nons-1.79.2.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "05ef7331fb5665130c4537a576c2d0fba333d0b94c56cc7bd01841db170b257d",
+      "exists_in_core": true,
+      "new_sha256": "05ef7331fb5665130c4537a576c2d0fba333d0b94c56cc7bd01841db170b257d",
+      "old_lock_sha256": "05ef7331fb5665130c4537a576c2d0fba333d0b94c56cc7bd01841db170b257d"
+    },
+    "spec_file": "docbook-xsl.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "docbook-xsl",
+  "run_id": "20260427T175349Z"
+}
